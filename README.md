@@ -57,7 +57,12 @@ sequenceDiagram
 
 ### 1. Installation
 
-Install the CLI globally:
+Install the CLI globally from npm:
+```bash
+npm install -g approve-flow
+```
+
+Or install locally from the source folder:
 ```bash
 npm install -g .
 ```
@@ -148,4 +153,4 @@ run();
 
 ## 📄 License
 
-MIT License. Copyright (c) 2026 Social Automation.
+MIT License. Copyright (c) 2026 forgexdev.

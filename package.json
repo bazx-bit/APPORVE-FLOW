@@ -2,6 +2,8 @@
   "name": "approve-flow",
   "version": "1.0.0",
   "description": "Human-in-the-loop approval gateway for AI agents",
+  "author": "forgexdev",
+  "license": "MIT",
   "main": "dist/server.js",
   "bin": {
     "approve-flow": "./dist/cli.js"
