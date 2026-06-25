@@ -1,0 +1,32 @@
+# Build and Dependency folders
+node_modules/
+dist/
+client/dist/
+client/node_modules/
+
+# Local database file
+data.json
+
+# Local Graphify graphs
+graphify-out/
+
+# Environment configurations
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
